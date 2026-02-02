@@ -1,303 +1,326 @@
-<!DOCTYPE html>
+<!doctype html>
 <html>
-<link rel="preconnect" href="https://fonts.google.com/specimen/Hanken+Grotesk">
-<head>
-  <style>
-    
-    body {
-      
-      background-color: hsl(221, 100%, 96%);
-      font-family: Hanken Grotesk, sans-serif;
-    }
+  <link
+    rel="preconnect"
+    href="https://fonts.google.com/specimen/Hanken+Grotesk"
+  />
+  <head>
+    <style>
+      body {
+        background-color: hsl(221, 100%, 96%);
+        font-family:
+          Hanken Grotesk,
+          sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
 
-    .grad1 {
-      height: 200px;
-      background-color: hsl(252, 100%, 67%);
-    }
+      .grad1 {
+        height: 200px;
+        background-color: hsl(252, 100%, 67%);
+      }
 
-    .main-container {
-      background-color: white;
-      display: flex;
-      height: 350px;
-      width: 500px;
-      justify-content: left;
-      align-content: center;
-      margin: 0 auto;
-      margin-top: 100px;
-      border-radius: 15px;
-    }
+      .main-container {
+        background-color: white;
+        display: flex;
+        height: 350px;
+        width: 500px;
+        justify-content: left;
+        align-content: center;
+        margin: 0 auto;
+        margin-top: 100px;
+        border-radius: 15px;
+      }
 
-    .one {
-      background-image: linear-gradient(to top, hsl(241, 81%, 54%), hsl(252, 100%, 67%));
-      width: 50%;
-      margin-left: 0%;
-      padding-left: 0%;
-      border-radius: 15px;
-      display: flex;
-      align-items: center;
-      flex-direction: column;
-    }
-    .summary{
-      font-size: 18px;
-      display: flex;
-      flex-direction: column;
-      margin: 20px 0 0 10px ;
-      font-weight: bold;
-    }
+      .one {
+        background-image: linear-gradient(
+          to top,
+          hsl(241, 81%, 54%),
+          hsl(252, 100%, 67%)
+        );
+        width: 50%;
+        margin-left: 0%;
+        padding-left: 0%;
+        border-radius: 15px;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+      }
+      .summary {
+        font-size: 18px;
+        display: flex;
+        flex-direction: column;
+        margin: 20px 0 0 10px;
+        font-weight: bold;
+      }
 
-    .two {
-      margin: auto;
-      font-weight: bold;
-      color:#333c54;
-    }
+      .two {
+        margin: auto;
+        font-weight: bold;
+        color: #333c54;
+      }
 
-    .main-buttons {
-      font-size: 15px;
-      display: flex;
-      flex-direction: column;
-    }
+      .main-buttons {
+        font-size: 15px;
+        display: flex;
+        flex-direction: column;
+      }
 
-    .button1 {
-      background-color: rgba(255, 246, 247);
-      border: none;
-      border-radius: 10px;
-      margin: 15px 0 5px 10px ;
-      width: 180px;
-      height: 40px;
-      color: white;
-      font-weight: bold;
-      font-size: 12px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 0 5px 0 5px;
-    }
+      .button1 {
+        background-color: rgba(255, 246, 247);
+        border: none;
+        border-radius: 10px;
+        margin: 15px 0 5px 10px;
+        width: 180px;
+        height: 40px;
+        color: white;
+        font-weight: bold;
+        font-size: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 5px 0 5px;
+      }
 
-    .button2 {
-      background-color: rgba(255, 250, 244);
-      border: none;
-      border-radius: 10px;
-      margin: 10px 0px 5px 10px;
-      width: 180px;
-      height: 40px;
-      color: white;
-      font-weight: bold;
-      font-size: 12px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 0 5px 0 5px;
-    }
+      .button2 {
+        background-color: rgba(255, 250, 244);
+        border: none;
+        border-radius: 10px;
+        margin: 10px 0px 5px 10px;
+        width: 180px;
+        height: 40px;
+        color: white;
+        font-weight: bold;
+        font-size: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 5px 0 5px;
+      }
 
-    .button3 {
-      background-color: rgba(242, 253, 249);
-      height: 40px;
-      margin: 10px 0 5px 10px;
-      width: 180px;
-      border: none;
-      border-radius: 10px;
-      color: white;
-      font-weight: bold;
-      font-size: 12px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 0 5px 0 5px;
-    }
+      .button3 {
+        background-color: rgba(242, 253, 249);
+        height: 40px;
+        margin: 10px 0 5px 10px;
+        width: 180px;
+        border: none;
+        border-radius: 10px;
+        color: white;
+        font-weight: bold;
+        font-size: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 5px 0 5px;
+      }
 
-    .button4 {
-      background-color: rgba(244, 244, 254);
-      height: 40px;
-      margin: 10px 0 0 10px;
-      width: 180px;
-      border: none;
-      border-radius: 10px;
-      color: white;
-      font-size: 12px;
-      font-weight: bold;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 0 5px 0 5px;
-    }
+      .button4 {
+        background-color: rgba(244, 244, 254);
+        height: 40px;
+        margin: 10px 0 0 10px;
+        width: 180px;
+        border: none;
+        border-radius: 10px;
+        color: white;
+        font-size: 12px;
+        font-weight: bold;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 5px 0 5px;
+      }
 
-    .button5 {
-      background-color: rgba(48, 59, 89);
-      height: 40px;
-      width: 200px;
-      margin: 20px 5px 0 5px;
-      border: none;
-      border-radius: 10px;
-      color: white;
-      font-weight: bold;
-      font-size: 12px;
-      border-radius: 40px;
-    }
-    .marks-got{
-      color: #333c54;
-    }
-    .marks-total{
-      color: rgba(160, 170, 172);
-    
-    }
-  
-    .continue{
-      display: flex;
-      justify-content: center;
-      align-items: center;
-  
-    }
-    .Photo-1 {
-      display: flex;
-      justify-content: left;
-      align-items: left;
-    }
-    .iconAndText{
-      display: flex;
-      gap: 10px;
-      margin-left: 10px;
-    }
-    .iconAndText2{
-      display: flex;
-      gap: 10px;
-      margin-left: 10px;
-    }
-    .iconAndText3{
-      display: flex;
-      gap: 10px;
-      margin-left: 10px;
-    }
-    .iconAndText4{
-      display: flex;
-      gap: 10px;
-      margin-left: 10px;
-    } 
-    .reaction{
-      color: hsl(0, 100%, 67%);
-      font-weight: bold;
-    }
-    .Memory{
-      color: hsl(39, 100%, 56%);
-      font-weight: bold;
-    }
-    .Visual{
-      color: hsl(234, 85%, 45%);
-      font-weight: bold;
-    } 
-    .Verbal{
-      color: hsl(166, 100%, 37%);
-      font-weight: bold;
-    }
-    .Your-Result{
-      color: rgba(211, 202, 255);
-      font-size: 15px;
-      font-weight: bold;
-      margin: 30px 0 25px 0 ;
-    }
-    .circle {
-      background-color: hsla(223, 4%, 33%, 0.171);
-       background-image: linear-gradient(to top, hsla(250, 4%, 31%, 0.033), rgba(70, 50, 234));
-      border-radius: 100%;
-      align-items: center;
-      font-weight: bold;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      width: 150px;
-      height: 150px;
-    }
-    .circle-text{
-      font-size: 60px;
-      margin-top: 0px;
-      margin-bottom: 0px;
-      color:rgba(253, 255, 255);
-    } 
-    .out-of{
-      color:rgba(138, 124, 255);
-      font-size: 10px;
-      margin-top: 0px;
-      margin-bottom: 0px;
-    }
-    .resultandcircle{
-      display: flex;
-      flex-direction: column;
-      align-items: center;
+      .button5 {
+        background-color: rgba(48, 59, 89);
+        height: 40px;
+        width: 200px;
+        margin: 20px 5px 0 5px;
+        border: none;
+        border-radius: 10px;
+        color: white;
+        font-weight: bold;
+        font-size: 12px;
+        border-radius: 40px;
+      }
+      .marks-got {
+        color: #333c54;
+      }
+      .marks-total {
+        color: rgba(160, 170, 172);
+      }
 
-    }
-    .marks{
-      display: flex;
-      align-items: center;
-      gap: 2px;
-    }
+      .continue {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .Photo-1 {
+        display: flex;
+        justify-content: left;
+        align-items: left;
+      }
+      .iconAndText {
+        display: flex;
+        gap: 10px;
+        margin-left: 10px;
+      }
+      .iconAndText2 {
+        display: flex;
+        gap: 10px;
+        margin-left: 10px;
+      }
+      .iconAndText3 {
+        display: flex;
+        gap: 10px;
+        margin-left: 10px;
+      }
+      .iconAndText4 {
+        display: flex;
+        gap: 10px;
+        margin-left: 10px;
+      }
+      .reaction {
+        color: hsl(0, 100%, 67%);
+        font-weight: bold;
+      }
+      .Memory {
+        color: hsl(39, 100%, 56%);
+        font-weight: bold;
+      }
+      .Visual {
+        color: hsl(234, 85%, 45%);
+        font-weight: bold;
+      }
+      .Verbal {
+        color: hsl(166, 100%, 37%);
+        font-weight: bold;
+      }
+      .Your-Result {
+        color: rgba(211, 202, 255);
+        font-size: 15px;
+        font-weight: bold;
+        margin: 30px 0 25px 0;
+      }
+      .circle {
+        background-color: hsla(223, 4%, 33%, 0.171);
+        background-image: linear-gradient(
+          to top,
+          hsla(250, 4%, 31%, 0.033),
+          rgba(70, 50, 234)
+        );
+        border-radius: 100%;
+        align-items: center;
+        font-weight: bold;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        width: 150px;
+        height: 150px;
+      }
+      .circle-text {
+        font-size: 60px;
+        margin-top: 0px;
+        margin-bottom: 0px;
+        color: rgba(253, 255, 255);
+      }
+      .out-of {
+        color: rgba(138, 124, 255);
+        font-size: 10px;
+        margin-top: 0px;
+        margin-bottom: 0px;
+      }
+      .resultandcircle {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .marks {
+        display: flex;
+        align-items: center;
+        gap: 2px;
+      }
     </style>
-  
-</head>
+  </head>
 
-<body>
-  <div class="main-container">
-    <div class="one">
-      <div class="resultandcircle">
-      <p class="Your-Result"> Your Result</p>
-      <div class="circle">
-        <p class="circle-text">76</p>
-        <p class="out-of">of 100</p>
-      </div>   
-    </div>
-    <h2 style="color: white; margin-top: 20px; margin-bottom: 0px;">Great</h2>
-    <p style="color: rgba(179, 179, 255); font-size: 12px; text-align: center; width: 170px;">You scored higher than 65% of the people who have taken these tests.</p>
-    </div>
-    <div class="two"> 
-  <div class="summary">Summary</div>
-      <div class="main-buttons">
-        <div  class="button1">
-          <div class="iconAndText">
-            <img src="./assets/images/icon-reaction.svg"alt="icon-reaction"> 
-                  <p class="reaction">Reaction</p>
-                </div>
-                <div class="marks">
-                <p class="marks-got">80</p>
-                  <p class="marks-total">/ 100</p>
-                  </div>
-
+  <body>
+    <div class="main-container">
+      <div class="one">
+        <div class="resultandcircle">
+          <p class="Your-Result">Your Result</p>
+          <div class="circle">
+            <p class="circle-text">76</p>
+            <p class="out-of">of 100</p>
+          </div>
         </div>
-        <div  class="button2">
-         <div class="iconAndText2">
-          <img src="./assets/images/icon-memory.svg"alt="icon-reaction"> 
-                  <p class="Memory">Memory</p>
-                </div>
-                  <div class="marks">
-                <p class="marks-got">80</p>
-                  <p class="marks-total">/ 100</p>
-                  </div>
-        </div>
-
-        <div  class="button3">
-         <div class="iconAndText3">
-          <img src="./assets/images/icon-verbal.svg"alt="icon-reaction"> 
-                  <p class="Verbal">Verbal</p>
-                </div>
-                  <div class="marks">
-                <p class="marks-got">80</p>
-                  <p class="marks-total">/ 100</p>
-                  </div>
-        </div>
-
-        <div  class="button4">
-         <div class="iconAndText4">
-          <img src="./assets/images/icon-visual.svg"alt="icon-reaction"> 
-                  <p class="Visual">Visual</p>
-                </div>
-                  <div class="marks">
-                <p class="marks-got">80</p>
-                  <p class="marks-total">/ 100</p>
-                  </div>
-        </div>
-
-        <div class="button5">
-          <p class="continue">Continue</p>
-        </div>
-
+        <h2 style="color: white; margin-top: 20px; margin-bottom: 0px">
+          Great
+        </h2>
+        <p
+          style="
+            color: rgba(179, 179, 255);
+            font-size: 12px;
+            text-align: center;
+            width: 170px;
+          "
+        >
+          You scored higher than 65% of the people who have taken these tests.
+        </p>
       </div>
-</body>
+      <div class="two">
+        <div class="summary">Summary</div>
+        <div class="main-buttons">
+          <div class="button1">
+            <div class="iconAndText">
+              <img
+                src="./assets/images/icon-reaction.svg"
+                alt="icon-reaction"
+              />
+              <p class="reaction">Reaction</p>
+            </div>
+            <div class="marks">
+              <p class="marks-got">80</p>
+              <p class="marks-total">/ 100</p>
+            </div>
+          </div>
+          <div class="button2">
+            <div class="iconAndText2">
+              <img src="./assets/images/icon-memory.svg" alt="icon-reaction" />
+              <p class="Memory">Memory</p>
+            </div>
+            <div class="marks">
+              <p class="marks-got">92</p>
+              <p class="marks-total">/ 100</p>
+            </div>
+          </div>
 
+          <div class="button3">
+            <div class="iconAndText3">
+              <img src="./assets/images/icon-verbal.svg" alt="icon-reaction" />
+              <p class="Verbal">Verbal</p>
+            </div>
+            <div class="marks">
+              <p class="marks-got">61</p>
+              <p class="marks-total">/ 100</p>
+            </div>
+          </div>
+
+          <div class="button4">
+            <div class="iconAndText4">
+              <img src="./assets/images/icon-visual.svg" alt="icon-reaction" />
+              <p class="Visual">Visual</p>
+            </div>
+            <div class="marks">
+              <p class="marks-got">73</p>
+              <p class="marks-total">/ 100</p>
+            </div>
+          </div>
+
+          <div class="button5">
+            <p class="continue">Continue</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
 </html>
